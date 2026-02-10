@@ -1,0 +1,239 @@
+.newsletter-card-section {
+  padding: 4rem 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: auto;
+}
+
+.newsletter-card {
+  width: 100%;
+  max-width: 600px;
+  background: linear-gradient(135deg, #1a1a1a 0%, #1f1f1f 100%);
+  border: 1px solid #2a2a2a;
+  border-radius: 24px;
+  padding: 3rem 2.5rem;
+  text-align: center;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  direction: rtl;
+}
+
+.mail-icon {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.mail-icon svg {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.newsletter-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 1rem 0;
+  line-height: 1.4;
+}
+
+.title-highlight {
+  background: linear-gradient(135deg, #FA9D1D 0%, #FFB347 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.newsletter-description {
+  font-size: 0.95rem;
+  color: #aaa;
+  margin: 0 0 2rem 0;
+  line-height: 1.6;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-direction: row-reverse;
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 0.9rem 1.2rem;
+  background: #0a0a0a;
+  border: 1px solid #3a3a3a;
+  border-radius: 12px;
+  color: #fff;
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.3s ease;
+  font-family: inherit;
+  text-align: right;
+}
+
+.newsletter-input::placeholder {
+  color: #666;
+}
+
+.newsletter-input:focus {
+  border-color: #FA9D1D;
+  box-shadow: 0 0 0 3px rgba(250, 157, 29, 0.1);
+}
+
+.newsletter-subscribe-btn {
+  padding: 0.9rem 2rem;
+  background: #FA9D1D;
+  color: #000;
+  border: none;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.newsletter-subscribe-btn:hover {
+  background: #FFB347;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(250, 157, 29, 0.3);
+}
+
+.newsletter-subscribe-btn:active {
+  transform: translateY(0);
+}
+
+.newsletter-footer {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #2a2a2a;
+}
+
+.benefits {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  flex-direction: row-reverse;
+}
+
+.benefit-item {
+  font-size: 0.8rem;
+  color: #888;
+  font-weight: 500;
+}
+
+.benefit-separator {
+  color: #555;
+  font-size: 0.8rem;
+}
+.social-proof {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+  flex-direction: row-reverse;
+}
+
+.avatars {
+  display: flex;
+  gap: -8px;
+  align-items: center;
+}
+
+.avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 2px solid #1a1a1a;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.avatar:hover {
+  transform: scale(1.1);
+}
+
+.avatar:not(:first-child) {
+  margin-right: -12px;
+}
+
+.proof-text {
+  font-size: 0.9rem;
+  color: #ddd;
+  font-weight: 600;
+  white-space: nowrap;
+}
+@media (max-width: 768px) {
+  .newsletter-card {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .newsletter-title {
+    font-size: 1.5rem;
+  }
+
+  .newsletter-form {
+    flex-direction: column-reverse;
+  }
+
+  .newsletter-input,
+  .newsletter-subscribe-btn {
+    width: 100%;
+  }
+
+  .newsletter-subscribe-btn {
+    padding: 0.9rem 1.5rem;
+  }
+
+  .benefits,
+  .social-proof {
+    flex-direction: column;
+  }
+
+  .benefits {
+    gap: 0.75rem;
+  }
+
+  .proof-text {
+    margin-top: 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .newsletter-card {
+    padding: 2rem 1rem;
+    border-radius: 16px;
+  }
+
+  .newsletter-title {
+    font-size: 1.3rem;
+  }
+
+  .newsletter-description {
+    font-size: 0.85rem;
+  }
+
+  .mail-icon svg {
+    width: 32px;
+    height: 32px;
+  }
+
+  .newsletter-input {
+    font-size: 0.9rem;
+    padding: 0.8rem 1rem;
+  }
+}

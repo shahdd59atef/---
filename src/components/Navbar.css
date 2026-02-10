@@ -1,0 +1,136 @@
+.navbar {
+  background-color: #161616;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  direction: rtl;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ff6b35;
+  text-decoration: none;
+  cursor: pointer;
+  transition: color 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.logo:hover {
+  color: #ff5722;
+}
+
+.logo-img {
+  height: 50px;
+  width: auto;
+  object-fit: contain;
+}
+
+.logo-section {
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  cursor: pointer;
+  transition: transform 0.3s;
+}
+
+.logo-section:hover {
+  transform: scale(1.02);
+}
+
+.logo-text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.logo-title {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.logo-subtitle {
+  color: #aaa;
+  font-size: 0.75rem;
+  margin: 0;
+  font-weight: 400;
+}
+
+.nav-links-container {
+  display: flex;
+  gap: 1.5rem;
+  background-color: rgba(26, 26, 26, 0.5);
+  padding: 0.8rem 2rem;
+  border-radius: 50px;
+  backdrop-filter: blur(10px);
+}
+
+.nav-link {
+  color: #aaa;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #ff6b35;
+}
+
+.nav-button {
+  background-color:#EE5F0F;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  font-size: 1rem;
+}
+
+.nav-button:hover {
+  background-color: #ff5722;
+}
+@media (max-width: 768px) {
+  .navbar-content {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+
+  .nav-links-container {
+    flex-basis: 100%;
+    justify-content: center;
+    order: 2;
+    padding: 0.6rem 1.5rem;
+    gap: 1rem;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+    order: 1;
+  }
+
+  .nav-button {
+    order: 3;
+    padding: 0.6rem 1.2rem;
+    font-size: 0.9rem;
+  }
+
+  .nav-link {
+    font-size: 0.9rem;
+  }
+}
